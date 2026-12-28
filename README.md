@@ -12,30 +12,60 @@ I enjoy developing practical software solutions, designing REST APIs, working wi
 - **Backend:** Node.js, Express.js, REST APIs
 - **Databases:** PostgreSQL, SQL, Knex.js
 - **Tools and Infrastructure:** Git, Docker, Docker Compose, Nginx, RabbitMQ
-- **Concepts:** Microservices, JWT authentication, role-based access control
+- **Concepts:** Service-oriented architecture, JWT authentication, session management, role-based access control
 
 ## Featured Project
 
-### Enterprise Resource Planning (ERP) System
+### Manufacturing ERP System
 
-Designed and developed a modular ERP solution for a manufacturing business, covering several operational areas:
+A modular Enterprise Resource Planning (ERP) application designed and developed for a manufacturing business. The system brings key operational workflows together in one platform, from human resources and inventory to production and customer management.
 
-- Human resources and employee management
-- Attendance tracking and payroll
-- Inventory and stock management
-- Production management
-- Machinery management
-- Customer management and internal messaging
+The project focuses on building practical business software with clear module boundaries, centralized data management, and role-based access.
 
-The application uses a React frontend and a Node.js backend, with PostgreSQL, Docker, and a microservices-oriented architecture.
+### Main Modules
 
-The source code and business data are private. The screenshots below provide a visual overview of selected application modules and features.
+- **Human Resources:** Employee records, attendance tracking, leave management, and workforce dashboards.
+- **Payroll:** Monthly payroll processing, salary components, overtime, deductions, and payslip generation.
+- **Inventory:** Product and material stock management.
+- **Production:** Production order management and manufacturing workflow tracking.
+- **Machinery:** Machinery-related operational management.
+- **Customers:** Customer records and commercial document management.
+- **Internal Communication:** Messaging between application users.
 
-### Application Interface
+### Technical Architecture
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js, Material UI, i18next |
+| Backend | Node.js, Express.js |
+| Database | PostgreSQL, Knex.js |
+| Authentication | JWT, session management, role-based access |
+| Infrastructure | Docker, Docker Compose, Nginx |
+| Messaging infrastructure | RabbitMQ |
+
+The frontend communicates with backend services through HTTP APIs. The backend is organized into separate services for the main business domains, with Nginx handling reverse proxy and routing.
+
+The interface supports French, English, and Arabic.
+
+### Technical Highlights
+
+- Designed REST API endpoints for multiple business modules.
+- Structured backend code around separate business services.
+- Implemented authentication, session handling, and role-based permissions.
+- Built attendance and payroll workflows with configurable business rules.
+- Connected inventory and production-related workflows.
+- Containerized application services and database infrastructure with Docker Compose.
+- Configured Nginx as a reverse proxy for application routing.
+
+### Screenshots
+
+The source code and business data are private. The screenshots below show selected application interfaces and generated documents.
+
+#### Application Login
 
 ![ERP Login](assets/erp/screenshots/login.png)
 
-### Human Resources Dashboard
+#### Human Resources Dashboard
 
 The HR dashboard provides an overview of workforce activity, attendance, payroll indicators, and employee performance.
 
@@ -43,27 +73,27 @@ The HR dashboard provides an overview of workforce activity, attendance, payroll
 
 ![HR Dashboard Performance](assets/erp/screenshots/hr-dashboard-performance.png)
 
-### Session Management
+#### Session Management
 
 ![Session Management](assets/erp/screenshots/session-management.png)
 
-### Payroll Management
+#### Payroll Management
 
 ![Payroll Management](assets/erp/screenshots/payroll-management.png)
 
-### Inventory Management
+#### Inventory Management
 
 ![Product Stock Management](assets/erp/screenshots/product-stock-management.png)
 
-### Product Technical Documentation
+#### Product Technical Documentation
 
 ![Big Bag Technical Sheet](assets/erp/screenshots/big-bag-technical-sheet.png)
 
-### Proforma Invoice Management
+#### Proforma Invoice Management
 
 ![Proforma Invoices Management](assets/erp/screenshots/proforma-invoices-management.png)
 
-### Generated Proforma Invoice
+#### Generated Proforma Invoice
 
 Proforma invoices can be generated as PDF documents with a QR code for verification.
 
