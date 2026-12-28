@@ -1,4 +1,4 @@
-# Amin Zeghlache
+# Mohammed Amin Zeghlache
 
 ### Junior Full-Stack Developer | React.js, Node.js, PostgreSQL
 
