@@ -1,4 +1,4 @@
-# Mohammed El Amin Zeghlache
+# Amin Zeghlache
 
 ### Junior Full-Stack Developer | React.js, Node.js, PostgreSQL
 
@@ -29,7 +29,45 @@ Designed and developed a modular ERP solution for a manufacturing business, cove
 
 The application uses a React frontend and a Node.js backend, with PostgreSQL, Docker, and a microservices-oriented architecture.
 
-The source code and business data are private. A public project overview and selected screenshots may be added separately.
+The source code and business data are private. The screenshots below provide a visual overview of selected application modules and features.
+
+### Application Interface
+
+![ERP Login](assets/erp/screenshots/login.png)
+
+### Human Resources Dashboard
+
+The HR dashboard provides an overview of workforce activity, attendance, payroll indicators, and employee performance.
+
+![HR Dashboard Overview](assets/erp/screenshots/hr-dashboard-overview.png)
+
+![HR Dashboard Performance](assets/erp/screenshots/hr-dashboard-performance.png)
+
+### Session Management
+
+![Session Management](assets/erp/screenshots/session-management.png)
+
+### Payroll Management
+
+![Payroll Management](assets/erp/screenshots/payroll-management.png)
+
+### Inventory Management
+
+![Product Stock Management](assets/erp/screenshots/product-stock-management.png)
+
+### Product Technical Documentation
+
+![Big Bag Technical Sheet](assets/erp/screenshots/big-bag-technical-sheet.png)
+
+### Proforma Invoice Management
+
+![Proforma Invoices Management](assets/erp/screenshots/proforma-invoices-management.png)
+
+### Generated Proforma Invoice
+
+Proforma invoices can be generated as PDF documents with a QR code for verification.
+
+![Proforma Invoice PDF with QR Code](assets/erp/screenshots/proforma-invoice-pdf-qr.png)
 
 ## Languages
 
